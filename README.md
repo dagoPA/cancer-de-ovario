@@ -12,23 +12,27 @@ This repository contains code and experiments for ovarian cancer subtyping using
 
 - `CLAM/`: Clustering-constrained Attention Multiple instance learning model (cleaned version with only essential dependencies)
 
-## Feature Extraction with CONCH
+## Feature Extraction with TRIDENT
 
-CONCH (CONtrastive learning for Computational Histopathology) is a feature extraction method based on a custom implementation of OpenCLIP for pathology images. It uses a vision transformer architecture to extract rich features from histopathology images that can be used for downstream tasks like classification.
+TRIDENT (TRanslational Image Detection and Extraction Network) is a feature extraction method for computational pathology developed by the Mahmood Lab. It provides state-of-the-art feature representations for histopathology images that can be used for downstream tasks like classification.
 
-To extract features using CONCH:
+To extract features using TRIDENT:
 
 1. Prepare your dataset of whole slide images (WSIs)
 2. Run the feature extraction script:
 ```bash
-python -m CLAM.extract_features \
-  --data_dir /path/to/wsi/data \
+python -m CLAM.extract_features_trident \
+  --data_h5_dir /path/to/wsi/patches \
+  --data_slide_dir /path/to/wsi/slides \
   --csv_path /path/to/dataset.csv \
   --feat_dir /path/to/output/features \
-  --batch_size 256
+  --batch_size 256 \
+  --model_type trident_vit_base
 ```
 
 The extracted features will be saved in both .h5 and .pt formats in the specified output directory.
+
+For more information about TRIDENT, visit the official repository: https://github.com/mahmoodlab/TRIDENT
 
 ## Running Experiments
 

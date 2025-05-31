@@ -15,7 +15,7 @@ srun --account your_account -t 72:00:00 -p gpu_partition -n 1 --gpus 1 --cpus-pe
 --task task_UBC_histo_subtyping \
 --model_type clam_sb \
 --log_data --subtyping \
---data_root_dir /path/to/features/CONCH \
+--data_root_dir /path/to/features/TRIDENT \
 --split_dir /path/to/splits/task_UBC_histo_subtyping_75 \
 --results_dir /path/to/results/baseline
 
@@ -39,7 +39,7 @@ srun --account your_account -t 72:00:00 -p gpu_partition -n 1 --gpus 1 --cpus-pe
 --dip_hidden_dim 128 \
 --log_data \
 --subtyping \
---data_root_dir /path/to/features/CONCH \
+--data_root_dir /path/to/features/TRIDENT \
 --split_dir /path/to/splits/task_UBC_histo_subtyping_75 \
 --results_dir /path/to/results
 
@@ -61,7 +61,7 @@ srun --account your_account -t 72:00:00 -p gpu_partition -n 1 --gpus 1 --cpus-pe
 --attention_sample_k 32 \
 --log_data \
 --subtyping \
---data_root_dir /path/to/features/CONCH \
+--data_root_dir /path/to/features/TRIDENT \
 --split_dir /path/to/splits/task_UBC_histo_subtyping_75 \
 --results_dir /path/to/results
 
@@ -80,6 +80,6 @@ srun --account your_account -t 72:00:00 -p gpu_partition -n 1 --gpus 1 --cpus-pe
 --task task_UBC_histo_subtyping \
 --model_type clam_mb \
 --log_data --subtyping \
---data_root_dir /path/to/features/CONCH \
+--data_root_dir /path/to/features/TRIDENT \
 --split_dir /path/to/splits/task_UBC_histo_subtyping_75 \
 --results_dir /path/to/results
